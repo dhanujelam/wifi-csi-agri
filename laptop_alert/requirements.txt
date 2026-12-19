@@ -1,0 +1,2 @@
+PySerial==3.5
+pyttsx3==2.90
