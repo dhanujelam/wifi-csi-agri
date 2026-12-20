@@ -40,7 +40,7 @@ This prototype turns commodity **ESP32 2.4 GHz transceivers** into a multi-beam 
 - **Spatial multi-link fusion** evaluates how many beams are simultaneously disturbed and the overall smoothed disturbance index to separate small perturbations, human crossings, and large-body (elephant-scale) blockages.
 - **Local visual & selective audio alerts:** A `160×128` ST7735 color TFT displays 6 diagnostic screens alongside a PWM RGB LED module, while an optional USB-serial laptop listener triggers a custom siren (`alarm.mp3`) **strictly on large-class detections**.
 
-Developed as part of **K! HACKS 4.0** (CEG Tech Forum, Anna University, Chennai) — pitch deck assets are included in [`presentation/`](presentation/).
+Developed as part of Student Innovation — pitch deck assets are included in [`presentation/`](presentation/).
 
 ---
 
